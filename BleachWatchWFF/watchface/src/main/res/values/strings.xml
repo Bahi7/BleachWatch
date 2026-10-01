@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Store-facing name. Keep it free of third-party trademarks if you publish publicly. -->
+    <string name="watch_face_name">Gotei 13</string>
+</resources>
